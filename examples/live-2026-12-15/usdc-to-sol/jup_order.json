@@ -1,0 +1,51 @@
+{
+  "feeBps": 2,
+  "feeMint": "So11111111111111111111111111111111111111112",
+  "gasless": false,
+  "guaranteedPrice": false,
+  "inAmount": "250000000",
+  "inUsdValue": 249.90681157896017,
+  "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "jitOptimized": false,
+  "mode": "ultra",
+  "otherAmountThreshold": "4438884605",
+  "outAmount": "4438884605",
+  "outUsdValue": 249.84469121048556,
+  "outputMint": "So11111111111111111111111111111111111111112",
+  "platformFee": {
+    "feeBps": 2,
+    "feeMint": "So11111111111111111111111111111111111111112"
+  },
+  "priceImpact": -0.02485741308214873,
+  "priceImpactPct": "-0.0002485741308214873",
+  "prioritizationFeeLamports": 0,
+  "prioritizationFeePayer": null,
+  "rentFeeLamports": 0,
+  "rentFeePayer": null,
+  "requestId": "01a27b2a-324a-7676-b16b-5d61810d421a",
+  "routePlan": [
+    {
+      "bps": 10000,
+      "percent": 100,
+      "swapInfo": {
+        "ammKey": "BH9my7Cf1XtPxXvbq1MGFE8Ru7kzs34y3LNDPcTF3Z9Z",
+        "inAmount": "250000000",
+        "inputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "label": "Obsidian",
+        "outAmount": "4439772559",
+        "outputMint": "So11111111111111111111111111111111111111112"
+      },
+      "usdValue": 249.90681157896017
+    }
+  ],
+  "router": "metis",
+  "signatureFeeLamports": 0,
+  "signatureFeePayer": null,
+  "slippageBps": 0,
+  "swapMode": "ExactIn",
+  "swapType": "aggregator",
+  "swapUsdValue": 249.90681157896017,
+  "taker": null,
+  "totalTime": 49,
+  "transaction": null
+}

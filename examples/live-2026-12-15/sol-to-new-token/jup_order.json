@@ -1,0 +1,51 @@
+{
+  "feeBps": 10,
+  "feeMint": "So11111111111111111111111111111111111111112",
+  "gasless": false,
+  "guaranteedPrice": false,
+  "inAmount": "2000000000",
+  "inUsdValue": 112.54598082744198,
+  "inputMint": "So11111111111111111111111111111111111111112",
+  "jitOptimized": false,
+  "mode": "ultra",
+  "otherAmountThreshold": "65797755735951",
+  "outAmount": "65797755735951",
+  "outUsdValue": 103.99807671919147,
+  "outputMint": "3P6Rk9NCVqkXaEQxFriz4fKUnzW8TqpZkbux91Lzpump",
+  "platformFee": {
+    "feeBps": 10,
+    "feeMint": "So11111111111111111111111111111111111111112"
+  },
+  "priceImpact": -7.595032754973582,
+  "priceImpactPct": "-0.07595032754973582",
+  "prioritizationFeeLamports": 0,
+  "prioritizationFeePayer": null,
+  "rentFeeLamports": 0,
+  "rentFeePayer": null,
+  "requestId": "01a27b2a-3f1a-769c-b6ad-e1acafa95db0",
+  "routePlan": [
+    {
+      "bps": 10000,
+      "percent": 100,
+      "swapInfo": {
+        "ammKey": "FnZe6kYaE1HoxezhuzmNkHw5ocDkmvT8t7uPdZDARfAg",
+        "inAmount": "2000000000",
+        "inputMint": "So11111111111111111111111111111111111111112",
+        "label": "Pump.fun",
+        "outAmount": "65863619355306",
+        "outputMint": "3P6Rk9NCVqkXaEQxFriz4fKUnzW8TqpZkbux91Lzpump"
+      },
+      "usdValue": 112.54598082744198
+    }
+  ],
+  "router": "metis",
+  "signatureFeeLamports": 0,
+  "signatureFeePayer": null,
+  "slippageBps": 0,
+  "swapMode": "ExactIn",
+  "swapType": "aggregator",
+  "swapUsdValue": 112.54598082744198,
+  "taker": null,
+  "totalTime": 8,
+  "transaction": null
+}

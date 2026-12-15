@@ -1,0 +1,59 @@
+{
+  "data": {
+    "attributes": {
+      "address": "3P6Rk9NCVqkXaEQxFriz4fKUnzW8TqpZkbux91Lzpump",
+      "banner_image_url": null,
+      "categories": [
+        "Pump Fun"
+      ],
+      "coingecko_coin_id": null,
+      "decimals": 6,
+      "description": null,
+      "developer_address": "4ESuKsjaU7LiRY7mpUC9ZzxtTG57n26T95TNewBfdrui",
+      "developer_holding_percentage": "37.21",
+      "discord_url": null,
+      "farcaster_url": null,
+      "freeze_authority": "no",
+      "gt_category_ids": [
+        "pump-fun"
+      ],
+      "gt_score": 20.77922077922078,
+      "gt_score_details": {
+        "creation": 0.0,
+        "holders": 31.25,
+        "info": 40.0,
+        "pool": 28.571,
+        "transaction": 0.0
+      },
+      "gt_verified": false,
+      "holders": {
+        "count": null,
+        "distribution_percentage": null,
+        "last_updated": "2026-12-15T19:24:31Z"
+      },
+      "image": {
+        "large": null,
+        "small": null,
+        "thumb": null
+      },
+      "image_url": null,
+      "is_honeypot": "unknown",
+      "is_nsfw": true,
+      "launchpad_details": {
+        "completed": false,
+        "completed_at": null,
+        "graduation_percentage": 0.45,
+        "migrated_destination_pool_address": null
+      },
+      "mint_authority": "no",
+      "name": "Fred the Raccoon",
+      "symbol": "FRED",
+      "telegram_handle": null,
+      "twitter_handle": "Squirrel_Dad12/status/2132916249394835767",
+      "websites": [],
+      "zora_url": null
+    },
+    "id": "solana_3P6Rk9NCVqkXaEQxFriz4fKUnzW8TqpZkbux91Lzpump",
+    "type": "token"
+  }
+}

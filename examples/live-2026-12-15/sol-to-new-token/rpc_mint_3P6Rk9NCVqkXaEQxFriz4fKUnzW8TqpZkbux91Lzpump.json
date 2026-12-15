@@ -1,0 +1,51 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "context": {
+      "apiVersion": "4.5.0-rc.1",
+      "slot": 481922470
+    },
+    "value": {
+      "data": {
+        "parsed": {
+          "info": {
+            "decimals": 6,
+            "extensions": [
+              {
+                "extension": "metadataPointer",
+                "state": {
+                  "authority": null,
+                  "metadataAddress": "3P6Rk9NCVqkXaEQxFriz4fKUnzW8TqpZkbux91Lzpump"
+                }
+              },
+              {
+                "extension": "tokenMetadata",
+                "state": {
+                  "additionalMetadata": [],
+                  "mint": "3P6Rk9NCVqkXaEQxFriz4fKUnzW8TqpZkbux91Lzpump",
+                  "name": "Fred the Raccoon",
+                  "symbol": "FRED",
+                  "updateAuthority": null,
+                  "uri": "https://ipfs.io/ipfs/bafkreifv7kfg7tu3vjxka6nwot4wsno3hbiex6b42per3kizvsma4b4mye"
+                }
+              }
+            ],
+            "freezeAuthority": null,
+            "isInitialized": true,
+            "mintAuthority": null,
+            "supply": "999999999996895"
+          },
+          "type": "mint"
+        },
+        "program": "spl-token-2022",
+        "space": 418
+      },
+      "executable": false,
+      "lamports": 1405950,
+      "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      "rentEpoch": 18446744073709551615,
+      "space": 418
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "data": {
+    "attributes": {
+      "address": "So11111111111111111111111111111111111111112",
+      "banner_image_url": null,
+      "categories": [],
+      "coingecko_coin_id": "wrapped-solana",
+      "decimals": 9,
+      "description": "",
+      "developer_address": null,
+      "developer_holding_percentage": null,
+      "discord_url": "https://discordapp.com/invite/pquxPsq",
+      "farcaster_url": null,
+      "freeze_authority": "no",
+      "gt_category_ids": [],
+      "gt_score": 89.6103896103896,
+      "gt_score_details": {
+        "creation": 0.0,
+        "holders": 87.5,
+        "info": 100.0,
+        "pool": 85.714,
+        "transaction": 100.0
+      },
+      "gt_verified": true,
+      "holders": {
+        "count": 3939368,
+        "distribution_percentage": {
+          "11_20": "4.5496",
+          "21_40": "3.884",
+          "rest": "31.4863",
+          "top_10": "60.0801"
+        },
+        "last_updated": "2026-12-15T19:17:39Z"
+      },
+      "image": {
+        "large": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "small": "https://coin-images.coingecko.com/coins/images/21629/small/solana.jpg?1696520989",
+        "thumb": "https://coin-images.coingecko.com/coins/images/21629/thumb/solana.jpg?1696520989"
+      },
+      "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+      "is_honeypot": "unknown",
+      "is_nsfw": false,
+      "mint_authority": "no",
+      "name": "Wrapped SOL",
+      "symbol": "SOL",
+      "telegram_handle": null,
+      "twitter_handle": "solana",
+      "websites": [
+        "https://solana.com"
+      ],
+      "zora_url": null
+    },
+    "id": "solana_So11111111111111111111111111111111111111112",
+    "type": "token"
+  }
+}

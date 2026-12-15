@@ -1,0 +1,112 @@
+{
+  "data": [
+    {
+      "attributes": {
+        "address": "FnZe6kYaE1HoxezhuzmNkHw5ocDkmvT8t7uPdZDARfAg",
+        "base_token_price_native_currency": "0.000000028157896328609",
+        "base_token_price_quote_token": "0.00000002815789633",
+        "base_token_price_usd": "0.000001587000962",
+        "fdv_usd": "1587.000962",
+        "market_cap_usd": null,
+        "name": "FRED / SOL",
+        "pool_created_at": "2026-12-15T19:21:41Z",
+        "price_change_percentage": {
+          "h1": "-38",
+          "h24": "-38",
+          "h6": "-38",
+          "m15": "-37.995",
+          "m30": "-37.995",
+          "m5": "-38"
+        },
+        "quote_token_price_base_token": "35514016.68398",
+        "quote_token_price_native_currency": "1.0",
+        "quote_token_price_usd": "56.360778645778389986089588216460097666882029139",
+        "reserve_in_usd": "1258.6521",
+        "token_price_usd": "0.000001587000962",
+        "transactions": {
+          "h1": {
+            "buyers": 448,
+            "buys": 653,
+            "sellers": 131,
+            "sells": 582,
+            "unique_traders": 449
+          },
+          "h24": {
+            "buyers": 448,
+            "buys": 653,
+            "sellers": 131,
+            "sells": 582,
+            "unique_traders": 449
+          },
+          "h6": {
+            "buyers": 448,
+            "buys": 653,
+            "sellers": 131,
+            "sells": 582,
+            "unique_traders": 449
+          },
+          "m15": {
+            "buyers": 448,
+            "buys": 653,
+            "sellers": 131,
+            "sells": 582,
+            "unique_traders": 449
+          },
+          "m30": {
+            "buyers": 448,
+            "buys": 653,
+            "sellers": 131,
+            "sells": 582,
+            "unique_traders": 449
+          },
+          "m5": {
+            "buyers": 448,
+            "buys": 653,
+            "sellers": 131,
+            "sells": 582,
+            "unique_traders": 449
+          }
+        },
+        "volume_usd": {
+          "h1": "17624.2152963418",
+          "h24": "17624.2152963418",
+          "h6": "17624.2152963418",
+          "m15": "17624.2152963418",
+          "m30": "17624.2152963418",
+          "m5": "17624.2152963418"
+        }
+      },
+      "id": "solana_FnZe6kYaE1HoxezhuzmNkHw5ocDkmvT8t7uPdZDARfAg",
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_3P6Rk9NCVqkXaEQxFriz4fKUnzW8TqpZkbux91Lzpump",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "pump-fun",
+            "type": "dex"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        }
+      },
+      "type": "pool"
+    }
+  ],
+  "included": [
+    {
+      "attributes": {
+        "name": "Pump.fun"
+      },
+      "id": "pump-fun",
+      "type": "dex"
+    }
+  ]
+}

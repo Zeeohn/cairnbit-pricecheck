@@ -27,7 +27,7 @@ Cairnbit existed before the hackathon: a Guard API and MCP server, in a separate
 
 ## Run it
 
-You need Rust 1.88 or later and a CoinGecko API key.
+You need Rust 1.88 or later and a CoinGecko API key. A free Demo key works: set `COINGECKO_PLAN=demo`.
 
 ```sh
 cp .env.example .env          # then put your own key in .env; never commit it
@@ -101,7 +101,32 @@ We do not ask for the FDV fallback for market cap: an unverified token must not 
 
 ## Screenshots
 
-(To add before submitting: a terminal run with `block`, one with `pass`, and an agent calling `check_swap` in Claude Code.)
+All three are live runs on 15 Dec 2026 (CoinGecko Demo API key, public Solana RPC, keyless Jupiter quote).
+
+**Sell 250 USDC for SOL: `warn`.** The quote is 1.00% below market value, at the warn limit, and the top 10 holders own 60% of wrapped SOL.
+
+![Live run, USDC to SOL, warn](docs/screenshots/live-warn-usdc-to-sol.png)
+
+**Sell 2 SOL for a pump.fun token whose pool was 55 minutes old: `block`.** The quote pays 6.55% less than market value (limit 3%). CoinGecko had no pool liquidity for it yet, and its GeckoTerminal score was 20.77.
+
+![Live run, SOL to a new token, block](docs/screenshots/live-block-new-token.png)
+
+**An AI agent (Claude Code) calls `check_swap` over MCP before it signs, gets `block` and tells the user not to sign.**
+
+![Agent calling check_swap](docs/screenshots/agent-check-swap.png)
+
+Both terminal runs were recorded with `--record` and are in `examples/live-2026-12-15/`, so you can replay them without a key:
+
+```sh
+cargo run --release -- check --sell So11111111111111111111111111111111111111112 \
+  --buy 3P6Rk9NCVqkXaEQxFriz4fKUnzW8TqpZkbux91Lzpump --amount 2000000000 \
+  --replay examples/live-2026-12-15/sol-to-new-token
+cargo run --release -- check --sell EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v \
+  --buy So11111111111111111111111111111111111111112 --amount 250000000 \
+  --replay examples/live-2026-12-15/usdc-to-sol
+```
+
+A replay is checked as of the time it was recorded, and its output says it is a replay.
 
 ## Design notes
 
