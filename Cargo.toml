@@ -1,0 +1,35 @@
+[package]
+name = "cairnbit-pricecheck"
+description = "Guard Price Check: before an AI agent signs a Solana swap, compare the quote with CoinGecko market data and on-chain mint data, and return pass, warn, block or cannot-verify with every number traced to its source."
+edition = "2024"
+rust-version = "1.88"
+license = "MIT"
+publish = false
+version = "0.1.0"
+
+# Standalone crate with its own workspace.
+[workspace]
+
+# Why each dependency (versions pinned, lockfile committed):
+# - serde_json: parse CoinGecko, Jupiter and Solana JSON-RPC responses; speak MCP (JSON-RPC) on stdio.
+# - ureq: one small blocking HTTPS client with rustls. No async runtime needed for a CLI and a stdio server.
+# Both pinned to exact versions.
+[[bin]]
+name = "pricecheck"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "=1.0.140"
+ureq = { version = "=2.12.1", features = ["json"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+unwrap_used = "deny"
+expect_used = "warn"
+dbg_macro = "deny"
+todo = "deny"
+float_arithmetic = "deny"

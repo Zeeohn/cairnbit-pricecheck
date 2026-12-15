@@ -1,0 +1,23 @@
+{
+  "data": [
+    {
+      "id": "solana_58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "type": "pool",
+      "attributes": {
+        "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+        "name": "X / SOL",
+        "reserve_in_usd": "45000000",
+        "pool_created_at": "2025-11-08T12:00:00Z",
+        "base_token_price_usd": "1"
+      },
+      "relationships": {
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ]
+}

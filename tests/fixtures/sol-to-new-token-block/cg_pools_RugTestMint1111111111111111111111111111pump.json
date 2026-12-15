@@ -1,0 +1,23 @@
+{
+  "data": [
+    {
+      "id": "solana_RugPoo1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "address": "RugPoo1111111111111111111111111111111111111",
+        "name": "X / SOL",
+        "reserve_in_usd": "4200",
+        "pool_created_at": "2026-12-13T09:00:00Z",
+        "base_token_price_usd": "1"
+      },
+      "relationships": {
+        "dex": {
+          "data": {
+            "id": "pump-fun",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "type": "token",
+    "attributes": {
+      "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "name": "USDC",
+      "symbol": "USDC",
+      "decimals": 6,
+      "mint_authority": "yes",
+      "freeze_authority": "yes",
+      "is_honeypot": "no",
+      "gt_score": "99.0",
+      "gt_verified": true,
+      "holders": {
+        "count": 5000000,
+        "distribution_percentage": {
+          "top_10": "40.2",
+          "11_20": "5.0",
+          "21_40": "5.0",
+          "rest": "10.0"
+        },
+        "last_updated": "2026-12-13T11:50:00Z"
+      }
+    }
+  }
+}

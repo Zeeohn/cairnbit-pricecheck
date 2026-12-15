@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": "solana_So11111111111111111111111111111111111111112",
+    "type": "token",
+    "attributes": {
+      "address": "So11111111111111111111111111111111111111112",
+      "name": "SOL",
+      "symbol": "SOL",
+      "decimals": 9,
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "is_honeypot": "no",
+      "gt_score": "95.1",
+      "gt_verified": true,
+      "holders": {
+        "count": 3500000,
+        "distribution_percentage": {
+          "top_10": "12.5",
+          "11_20": "5.0",
+          "21_40": "5.0",
+          "rest": "10.0"
+        },
+        "last_updated": "2026-12-13T11:50:00Z"
+      }
+    }
+  }
+}

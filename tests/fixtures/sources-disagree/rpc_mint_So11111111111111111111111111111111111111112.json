@@ -1,0 +1,27 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "context": {
+      "slot": 389000000
+    },
+    "value": {
+      "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "lamports": 1461600,
+      "executable": false,
+      "data": {
+        "program": "spl-token",
+        "parsed": {
+          "type": "mint",
+          "info": {
+            "decimals": 9,
+            "mintAuthority": null,
+            "freezeAuthority": "3sNBr7kMccME5D55xNgsmYpZnzPgP2g12CixAajXypn6",
+            "isInitialized": true,
+            "supply": "1000000000000000"
+          }
+        }
+      }
+    }
+  }
+}

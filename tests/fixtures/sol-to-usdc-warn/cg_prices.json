@@ -1,0 +1,24 @@
+{
+  "data": {
+    "id": "fixture",
+    "type": "simple_token_price",
+    "attributes": {
+      "token_prices": {
+        "So11111111111111111111111111111111111111112": "142.3171",
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "0.9998"
+      },
+      "market_cap_usd": {
+        "So11111111111111111111111111111111111111112": "69000000000",
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "74000000000"
+      },
+      "total_reserve_in_usd": {
+        "So11111111111111111111111111111111111111112": "2100000000",
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "900000000"
+      },
+      "last_trade_timestamp": {
+        "So11111111111111111111111111111111111111112": 1797163198,
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": 1797163195
+      }
+    }
+  }
+}
